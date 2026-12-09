@@ -1,0 +1,37 @@
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.group {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.group label {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.group input[type="number"], .group select {
+  border: 1px solid var(--border-grey);
+  border-radius: 6px;
+  padding: 8px 16px;
+  font-size: 16px;
+  width: 112px;
+}
+
+.group select {
+  width: 200px;
+}
+
+.group input[type="checkbox"] {
+  width: 36px;
+  height: 36px;
+  accent-color: var(--green);
+  cursor: pointer;
+}

@@ -1,0 +1,47 @@
+.header {
+  border-bottom: 1px solid var(--border-grey);
+  padding: 28px 0;
+  background: var(--white);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav {
+  display: flex;
+  gap: 32px;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.nav a:hover, .active {
+  color: var(--green);
+}
+
+.cartLink {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.badge {
+  position: absolute;
+  top: 4px;
+  left: -4px;
+  background-color: var(--green);
+  color: var(--white);
+  font-size: 12px;
+  font-weight: 600;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

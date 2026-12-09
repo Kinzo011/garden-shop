@@ -1,0 +1,179 @@
+.page {
+  padding-top: 40px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.header h1 {
+  font-size: 64px;
+  font-weight: 700;
+  margin-right: 32px;
+}
+
+.line {
+  flex: 1;
+  height: 1px;
+  background: var(--border-grey);
+}
+
+.backBtn {
+  border: 1px solid var(--border-grey);
+  border-radius: 6px;
+  padding: 8px 16px;
+  color: var(--grey);
+}
+
+.empty p {
+  font-size: 20px;
+  margin-bottom: 32px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.itemsList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cartItem {
+  display: flex;
+  border: 1px solid var(--border-grey);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.cartItem img {
+  width: 200px;
+  height: 180px;
+  object-fit: cover;
+  border-right: 1px solid var(--border-grey);
+}
+
+.itemDetails {
+  flex: 1;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.itemTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.itemTop h3 {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.itemTop button {
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.itemBottom {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.counter {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--border-grey);
+  border-radius: 6px;
+}
+
+.counter button {
+  width: 58px;
+  height: 58px;
+  border: none;
+  background: transparent;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.counter span {
+  width: 96px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.prices {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+}
+
+.current {
+  font-size: 40px;
+  font-weight: 600;
+}
+
+.old {
+  font-size: 20px;
+  color: var(--grey);
+  text-decoration: line-through;
+}
+
+.orderBox {
+  background: var(--light-grey);
+  border-radius: 12px;
+  padding: 32px;
+}
+
+.orderBox h2 {
+  font-size: 40px;
+  margin-bottom: 24px;
+}
+
+.summaryText {
+  font-size: 40px;
+  color: var(--grey);
+}
+
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 32px;
+}
+
+.totalRow span {
+  font-size: 40px;
+  color: var(--grey);
+}
+
+.totalRow strong {
+  font-size: 64px;
+  font-weight: 700;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form input {
+  background: var(--white);
+  border: 1px solid var(--border-grey);
+  border-radius: 6px;
+  padding: 16px 32px;
+  font-size: 20px;
+}

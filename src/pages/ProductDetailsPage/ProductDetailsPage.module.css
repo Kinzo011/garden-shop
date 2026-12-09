@@ -1,0 +1,87 @@
+.page {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 32px;
+  padding-top: 40px;
+}
+
+.imageCol img {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.title {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 32px;
+}
+
+.priceRow {
+  display: flex;
+  align-items: baseline;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.price {
+  font-size: 64px;
+  font-weight: 700;
+}
+
+.oldPrice {
+  font-size: 40px;
+  color: var(--grey);
+  text-decoration: line-through;
+}
+
+.badge {
+  background: var(--green);
+  color: var(--white);
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 20px;
+  font-weight: 600;
+  align-self: flex-start;
+}
+
+.actions {
+  display: flex;
+  gap: 32px;
+  margin-bottom: 32px;
+}
+
+.counter {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--border-grey);
+  border-radius: 6px;
+}
+
+.counter button {
+  width: 58px;
+  height: 58px;
+  background: transparent;
+  border: none;
+  font-size: 24px;
+  color: var(--grey);
+  cursor: pointer;
+}
+
+.counter span {
+  width: 96px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.description h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.description p {
+  font-size: 16px;
+  line-height: 1.5;
+}
